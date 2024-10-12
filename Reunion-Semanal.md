@@ -14,12 +14,13 @@ Temas discutidos:
     Asignación de Tareas de Diseño:
         Nicolás: HU05 y HU06
         Jerson:  HU01 y HU02
-        Aarón:   HU04 y HU05
+        Aaron:   HU04 y HU05
         José:    HU07 y HU08
 
     Herramientas de Trabajo:
         Acordamos utilizar Compose como herramienta principal de desarrollo.
         Se decidió trabajar en Figma para los diseños.
+        Acordamos avanzar con el propotipado de la aplicación e ir revisando por individual el Backend.
 
     Sesiones Semanales:
         La sesión semanal (Weekly) será de 7:00 PM a 7:45 PM todos los días Martes.
