@@ -29,6 +29,11 @@ Próximos pasos:
 
     Continuar con las tareas asignadas y coordinar avances en la próxima sesión.
 
+Documentos relacionados:
+
+  Se trabajó en un documento de contrato disponible en el siguiente enlace: 
+  https://docs.google.com/document/d/1uDSonPe612majvAoYMxhhnIeZJcB37qSLiQ8EaCYWxM/edit?usp=sharing
+
 Cierre:
 
 La reunión finalizó a las 10:15 PM.
