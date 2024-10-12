@@ -1,1 +1,1 @@
-Welcome to the vinylOS-ua wiki!
+[Inception](Inception)
