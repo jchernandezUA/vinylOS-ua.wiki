@@ -1,1 +1,25 @@
-Welcome to the vinylOS-ua wiki!
+##  Integrantes
+
+|Nombre|Correo|
+|--|--|
+|Aaron Nieves|a.nievesj@uniandes.edu.co|
+|Jerson Florez|ja.florezr1@uniandes.edu.co|
+|José Carlos Hernandez|jc.hernandez23@uniandes.edu.co|
+|Nicolas García|ne.garciav1@uniandes.edu.co|
+
+## Acuerdos 
+|||
+|--|--|
+| Metodología | Scrumban|
+|Frecuencia de reuniones | 2 por semana (Martes - Jueves)
+|Horario de las reuniones | 19:00 a 19:45 COL.
+|Plataforma para reuniones | Slack - Teams|
+|Forma de comunicación | Formal Slack - Informal Grupo WhatsApp|
+|Herramienta de Gestión | Github|
+
+## Sprint 1
+
+## Sprint 1
+
+## Sprint 1
+
