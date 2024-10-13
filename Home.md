@@ -17,9 +17,18 @@
 |Forma de comunicación | Formal Slack - Informal Grupo WhatsApp|
 |Herramienta de Gestión | Github|
 
-## Sprint 1
+## Inception
+
+[Sesión 1](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#sesi%C3%B3n-1)
+
+[Backlog](https://github.com/jchernandezUA/vinylOS-ua/issues)
+
+[Board](https://github.com/users/jchernandezUA/projects/5)
+
+[Figma]
 
 ## Sprint 1
 
-## Sprint 1
+## Sprint 2
 
+## Iteración 3
