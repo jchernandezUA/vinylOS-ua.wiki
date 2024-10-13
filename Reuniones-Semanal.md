@@ -3,6 +3,7 @@
 
 # Semana 1
 
+## Sesión 1
 Minuta de la Daily Meeting **(Semana 1)** - Viernes 9:30 PM
 
 Fecha: Viernes, 11 de Octubre de 2024
