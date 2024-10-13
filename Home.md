@@ -25,7 +25,7 @@
 
 [Board](https://github.com/users/jchernandezUA/projects/5)
 
-[Figma]
+[Figma](https://www.figma.com/design/Z7pS9LPwdavlKdjEIockVR/VinylOS?t=FDod100k5x6wzmbU-0)
 
 ## Sprint 1
 
