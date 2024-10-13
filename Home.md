@@ -31,4 +31,4 @@
 
 ## Sprint 2
 
-## Iteración 3
+## Sprint 3
