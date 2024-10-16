@@ -22,7 +22,8 @@
 [Sesión 1](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#sesi%C3%B3n-1)
 
 [Historias de usuario](https://github.com/jchernandezUA/vinylOS-ua/issues?q=is%3Aopen+is%3Aissue+label%3A%22Historia+de+Usuario%22)
-[Backlog](https://github.com/jchernandezUA/vinylOS-ua/issues)
+
+[Backlog](https://github.com/jchernandezUA/vinylOS-ua/issues?q=is%3Aopen+is%3Aissue+label%3ATarea)
 
 [Board](https://github.com/users/jchernandezUA/projects/5)
 
