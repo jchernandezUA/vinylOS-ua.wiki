@@ -17,7 +17,7 @@ Temas discutidos:
     Asignación de Tareas de Diseño:
         Nicolás: HU05 y HU06
         Jerson:  HU01 y HU02
-        Aaron:   HU04 y HU05
+        Aaron:   HU03 y HU04
         José:    HU07 y HU08
 
     Herramientas de Trabajo:
