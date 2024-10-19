@@ -29,6 +29,9 @@
 
 [Figma](https://www.figma.com/design/Z7pS9LPwdavlKdjEIockVR/VinylOS?t=FDod100k5x6wzmbU-0)
 
+[Prototipo](https://www.figma.com/proto/Z7pS9LPwdavlKdjEIockVR/VinylOS?node-id=143-3516&t=vHKJIRa3VMZusp46-1)
+
+
 ## Sprint 1
 
 ## Sprint 2
