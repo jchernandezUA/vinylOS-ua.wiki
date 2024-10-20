@@ -11,7 +11,7 @@
 |||
 |--|--|
 | Metodología | Scrumban|
-|Frecuencia de reuniones | 2 por semana (Martes - Jueves)
+|Frecuencia de reuniones | 2 por semana (Lunes - Jueves)
 |Horario de las reuniones | 19:00 a 19:45 COL.
 |Plataforma para reuniones | Slack - Teams|
 |Forma de comunicación | Formal Slack - Informal Grupo WhatsApp|
