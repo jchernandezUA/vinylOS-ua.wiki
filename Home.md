@@ -23,9 +23,9 @@
 
 [Historias de usuario](https://github.com/jchernandezUA/vinylOS-ua/issues?q=is%3Aopen+is%3Aissue+label%3A%22Historia+de+Usuario%22)
 
-[Backlog](https://github.com/jchernandezUA/vinylOS-ua/issues?q=is%3Aopen+is%3Aissue+label%3ATarea)
+[Tareas](https://github.com/jchernandezUA/vinylOS-ua/issues?q=is%3Aopen+is%3Aissue+label%3ATarea)
 
-[Board](https://github.com/users/jchernandezUA/projects/5)
+[Backlog](https://github.com/users/jchernandezUA/projects/5)
 
 [Figma](https://www.figma.com/design/Z7pS9LPwdavlKdjEIockVR/VinylOS?t=FDod100k5x6wzmbU-0)
 
