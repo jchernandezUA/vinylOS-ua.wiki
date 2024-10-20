@@ -31,7 +31,7 @@
 
 [Figma-desing](https://www.figma.com/design/Z7pS9LPwdavlKdjEIockVR/VinylOS?t=FDod100k5x6wzmbU-0)
 
-[Figma-prototype](https://www.figma.com/proto/Z7pS9LPwdavlKdjEIockVR/VinylOS?node-id=0-1&t=odziD6pZTCU1Mk4B-1)
+[Figma-prototype](https://www.figma.com/proto/Z7pS9LPwdavlKdjEIockVR/VinylOS?node-id=143-3516&t=uUPdBfao4b2XBVf2-1)
 
 ## Sprint 1
 
