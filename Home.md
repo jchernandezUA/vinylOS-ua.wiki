@@ -20,6 +20,7 @@
 ## Inception
 
 [Sesión 1](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#sesi%C3%B3n-1)
+
 [Sesión 2](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#semana-2)
 
 [Historias de usuario](https://github.com/jchernandezUA/vinylOS-ua/issues?q=is%3Aopen+is%3Aissue+label%3A%22Historia+de+Usuario%22)
