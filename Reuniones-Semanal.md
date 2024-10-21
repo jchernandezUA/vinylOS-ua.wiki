@@ -61,3 +61,60 @@ La reunión finalizó a las 10:15 PM.
 <h3>Próximos Pasos</h3><ul><li><strong>Cada miembro</strong> debe completar sus historias de usuario y añadirlas a GitHub.</li><li><strong>Asignar</strong> las historias de usuario a los milestones correspondientes.</li><li><strong>Crear</strong> las tareas de implementación y asignarlas en el tablero Kanban.</li><li><strong>Desarrollar</strong> los wireframes asociados a las historias de usuario.</li><li><strong>Planificar</strong> y asistir a la reunión de revisión y estimación de puntos el viernes.</li></ul><p><strong>Cierre de la reunión:</strong></p><ul><li>Se agradeció la participación de todos y se motivó al equipo a continuar con el buen trabajo.</li><li>La reunión concluyó con el compromiso de avanzar en las tareas asignadas y mantener una comunicación efectiva.</li></ul>
 </body>
 </html>
+
+
+***
+
+### Minuta de Reunión - Planning Poker
+
+**Fecha:** 20 de octubre de 2024  
+**Hora de Inicio:** 06:00 PM  
+**Participantes:** Aaron, Nicolás, José, Jerson
+
+**Objetivo de la reunión:**  
+Realizar la estimación de esfuerzo para las historias de usuario del proyecto de desarrollo de software para dispositivos móviles. Utilizando la técnica de Planning Poker, se discutió cada historia para asignar puntos de esfuerzo, considerando la complejidad y los recursos necesarios.
+
+---
+
+### Agenda de la Reunión
+
+1. **Introducción**
+   - Se explicó la metodología de Planning Poker y la importancia de estimar de manera precisa el esfuerzo requerido para cada historia de usuario.
+   - Cada miembro del equipo presentó su percepción de complejidad para las historias propuestas.
+
+2. **Revisión y Estimación de Historias de Usuario**
+   - Se procedió a discutir cada historia, evaluando los puntos clave, posibles dificultades y necesidades adicionales.
+   - Los puntos de esfuerzo se asignaron tras la votación y discusión, reflejando la complejidad técnica y el trabajo necesario.
+
+3. **Asignación de Puntos**
+   - Se completó la asignación de puntos para las historias de usuario. A continuación, se presenta un resumen de las historias discutidas y sus respectivas estimaciones:
+
+### Resumen de Historias de Usuario
+
+| **Historia** | **Descripción** | **Puntos Asignados** |
+|--------------|-----------------|----------------------|
+| **Historia 1**   | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. Se debe mostrar un listado de álbumes disponibles con imágenes, nombres y placeholders si no hay imágenes. | **5** |
+| **Historia 2**   | Como usuario visitante, quiero ver el detalle de un álbum para ampliar la información sobre él. Incluye mostrar detalles como la lista de pistas, género, intérpretes, y manejar mensajes de error si no hay conexión. | **8** |
+| **Historia 3**   | Como usuario visitante, quiero ver el listado de artistas para seleccionar el que me interesa. El listado debe incluir nombres e imágenes miniatura, con placeholders si no hay imágenes. | **3** |
+| **Historia 4**   | Como usuario visitante, quiero ver el detalle de un artista para conocer sus gustos y álbumes asociados. Se debe manejar la navegación para volver al listado principal. | **3** |
+| **Historia 5**   | Como usuario visitante, quiero consultar el listado de coleccionistas para seleccionar el que me interesa. Cada entrada debe mostrar el nombre y una imagen del coleccionista. | **3** |
+| **Historia 6**   | Como coleccionista, quiero agregar tracks a un álbum para actualizar el catálogo. Se debe permitir la selección múltiple de tracks que no estén asociados al álbum, con confirmación tras la asociación. | **3** |
+| **Historia 7**   | Como usuario visitante, quiero buscar y filtrar álbumes por criterios específicos para encontrar más fácilmente lo que busco. Incluye opciones de búsqueda avanzada. | **8** |
+| **Historia 8**   | Como administrador, quiero eliminar álbumes que ya no estén disponibles para mantener actualizado el catálogo. La funcionalidad debe manejar confirmaciones y mensajes de error adecuados. | **8** |
+
+### Resumen de Discusiones
+
+- **Historia 2 y 7:** Ambas historias se identificaron como las más complejas, requiriendo integración con múltiples funcionalidades como navegación, manejo de errores y búsqueda avanzada.
+- **Historia 4 y 5:** Se discutió la posibilidad de simplificar estas historias, manteniendo la navegación entre pantallas de manera uniforme.
+- **Historia 6:** Se decidió unificar la lógica de selección múltiple, simplificando el proceso de asociación de tracks a álbumes.
+- **Historia 8:** Se consideró la importancia de la seguridad y confirmación al eliminar contenido, asignando un esfuerzo elevado.
+
+### Conclusiones y Próximos Pasos
+
+- Las estimaciones finales se documentaron y acordaron por el equipo. 
+- Los miembros del equipo deben revisar las tareas asignadas en el tablero Kanban y preparar los recursos necesarios para el inicio de las implementaciones.
+
+**Hora de finalización:** 8:00 PM
+
+---
+
