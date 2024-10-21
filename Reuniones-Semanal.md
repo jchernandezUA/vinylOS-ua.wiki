@@ -65,13 +65,13 @@ La reunión finalizó a las 10:15 PM.
 
 ***
 
-### Minuta de Reunión - Planning Poker
+# Minuta de Reunión - Planning Poker
 
 **Fecha:** 20 de octubre de 2024  
 **Hora de Inicio:** 06:00 PM  
 **Participantes:** Aaron, Nicolás, José, Jerson
 
-**Objetivo de la reunión:**  
+### **Objetivo de la reunión:**  
 Realizar la estimación de esfuerzo para las historias de usuario del proyecto de desarrollo de software para dispositivos móviles. Utilizando la técnica de Planning Poker, se discutió cada historia para asignar puntos de esfuerzo, considerando la complejidad y los recursos necesarios.
 
 ---
