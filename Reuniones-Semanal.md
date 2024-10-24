@@ -118,3 +118,34 @@ Realizar la estimación de esfuerzo para las historias de usuario del proyecto d
 
 ---
 
+# Semana 3
+
+## Sesión 1
+
+**Fecha:** 22 de octubre de 2024 **Hora de Inicio** 7:00PM
+
+### Asistentes
+
+Aaron, José, Nicolás, Jerson
+
+### Resumen de Temas Discutidos
+
+| **Tema**                               | **Descripción**                                                                                                                                                      |
+|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Revisión de la Clase Anterior          | **Tema Principal:** Patrón de arquitectura **Model-View-ViewModel (MVVM)** en Android.                                                                               |
+| Retrospectiva de la Fase de Inception  | **Acciones:**<br> - Realizar retrospectiva utilizando la plantilla **Starfish** o una **mesa de Scrum**.<br> - Herramientas sugeridas: **Miro**, **EasyRetro**.      |
+| Preparación del Primer Sprint          | **Entregables:**<br> - Crear el APK listo para instalar.<br> - Configurar el repositorio (README, tablero, wiki, **GitFlow**).<br> - Implementar historias de usuario.<br> - Elaborar estrategia de pruebas (casos de prueba, reportes). |
+| Montaje del Backend para Pruebas       | **Problemas:** Dificultades con **Heroku**.<br> **Propuestas:**<br> - Solicitar colaboración para el montaje.<br> - Usar **AWS** versión gratuita.                    |
+| Implementación de Pantallas y Arquitectura | **Tareas Actuales:**<br> - Crear pantallas para la **lista de álbumes** y **artistas**.<br> - Establecer la **arquitectura** base de la aplicación.                   |
+| Estrategia de Pruebas                  | **Acciones:**<br> - Colaborar en el documento de estrategia de pruebas.<br> - Incluir pruebas exploratorias y automatizadas con **Espresso Recorder**.<br> - Asegurar compatibilidad desde **Android Lollipop (API 21)** en adelante. |
+| Parcial de la Asignatura               | **Recordatorio:** El parcial es esta semana y será teórico.<br> **Recomendación:** Estudiar material del curso, especialmente sobre **Jetpack Compose**.             |
+| Explicación de la Arquitectura MVVM y Flujos de Datos | **Puntos Clave:**<br> - Separación entre capa de presentación y datos.<br> - Uso de **StateFlows** y **DataState** en Kotlin para manejo de estado.<br> - Implementación de **Jetpack Compose** para la interfaz de usuario.<br> - Importancia de separar modelos de dominio de respuestas de red (**DTOs**). |
+
+### Próximos Pasos
+- **Responsabilidades:**
+  - Finalizar la implementación de la arquitectura y la pantalla principal.
+  - Trabajar en las pantallas asignadas.
+  - Revisar y familiarizarse con el código y la arquitectura propuesta.
+  - Compartir el video de la sesión para facilitar la comprensión.
+
+---
