@@ -33,6 +33,8 @@
 
 [Figma-prototype](https://www.figma.com/proto/Z7pS9LPwdavlKdjEIockVR/VinylOS?node-id=143-3516&t=uUPdBfao4b2XBVf2-1)
 
+[Retrospectiva](https://easyretro.io/publicboard/GojAETTB3MRpmIO2MQ72vAwiAQZ2/e48b2c61-9424-414a-b307-5b322abeab69)
+
 ## Sprint 1
 
 [Reunión Semana 3](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#semana-3)
