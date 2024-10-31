@@ -149,3 +149,46 @@ Aaron, José, Nicolás, Jerson
   - Compartir el video de la sesión para facilitar la comprensión.
 
 ---
+
+# Semana 4
+
+**Fecha:** 29 de Octubre de 2024, 7:30PM
+
+**Asistentes:**
+- Aaron
+- José
+- Jerson
+- Nicolás
+
+## Resumen de la Reunión
+
+Se revisaron los requisitos para la entrega de esta semana, discutiendo principalmente la implementación de pruebas automatizadas con Espresso debido a incompatibilidades de Espresso Recorder con Jetpack Compose. Espresso fue seleccionado por ser más práctico y con mayor soporte. Además, se acordaron lineamientos para la estructura del proyecto y se definieron las acciones para corregir la configuración de ramas en GitHub, con el objetivo de asegurar una integración continua y flujo de despliegue óptimos.
+
+## Temas Principales
+
+| **Tema**                              | **Descripción**                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Entrega de Esta Semana**            | Requisitos para esta semana: aplicación con pruebas automatizadas, estrategia de pruebas documentada, diseño de arquitectura y README actualizado. El repositorio debe estar listo el domingo, etiquetado como `release` y en la rama principal. No se requiere envío adicional; la revisión será directa en el repositorio y cada miembro debe contribuir en el esquema de Gitflow.                                       |
+| **Pruebas Automatizadas con Espresso**| Debido a incompatibilidades con Jetpack Compose, no se usará Espresso Recorder. Se optará por pruebas programáticas con Espresso. Aarón compartirá recursos sobre cómo implementarlo en Compose y se harán ajustes para minimizar dependencias. Aunque se consideró Kraken como alternativa, el equipo prefirió Espresso por ser más familiar y contar con mayor soporte en la comunidad.                              |
+| **Estructura del Proyecto y Arquitectura** | La organización del código será en módulos y paquetes coherentes, siguiendo el patrón MVVM. Cada miembro desarrollará sus propios screens y view models manteniendo un acoplamiento bajo para facilitar el mantenimiento. La aplicación consumirá el API REST para implementar las historias de usuario, y las instrucciones del README deben ser suficientes para construir la aplicación localmente. |
+| **Integración Continua y Release**    | Se configuró un workflow de GitHub Actions para el manejo de releases, incluyendo etiquetado de versiones, ramas de release y merges a la principal. Próximamente se integrarán las pruebas automatizadas al workflow. Se corregirá la estructura de ramas para asegurar la sincronización de `main` y `develop`, y la aplicación deberá estar firmada para instalaciones en dispositivos Android.                   |
+
+## Acciones y Próximos Pasos
+
+| **Miembro** | **Acción**                                                                                  | **Descripción**                                                                                                                     | **Fecha Límite**               |
+|-------------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
+| **Todos**   | Avanzar en las tareas asignadas y desarrollar pantallas correspondientes.                  | Completar el desarrollo de las pantallas asignadas y revisar que están organizadas según la estructura acordada.                    | Antes del Jueves |
+| **Aaron**   | Compartir ejemplos y videos sobre pruebas con Espresso y Compose.                           | Proveer ejemplos de implementación de pruebas con Espresso para su integración en Compose.                                         | Próximamente                   |
+| **Jerson**  | Resolver problemas con la ejecución de la aplicación.                                       | Identificar y resolver cualquier error que impida la ejecución de la aplicación, pidiendo soporte si es necesario.                  | Antes del Jueves |
+| **José**    | Completar la estrategia de pruebas en el wiki.                                              | Documentar la estrategia de pruebas en el wiki de GitHub, incluyendo todos los casos de prueba automatizados requeridos.            | Antes de la entrega            |
+| **Nicolás** | Sincronizar ramas de `develop` a `main`.                                                   | Asegurar que la rama `main` esté actualizada y corregir conflictos en las ramas de release.                                        | Inmediato                      |
+| **José** | Integrar el setup de la arquitectura y preparar pruebas para integración.                                                   | Configurar la arquitectura inicial en el proyecto y preparar las pruebas automatizadas para integrarlas al flujo de trabajo.                                        | Inmediato                      |
+
+## Notas Adicionales
+
+- **Emuladores:** Genymotion es una alternativa sugerida si persisten problemas con el emulador de Android Studio.
+- **Comunicación:** Es importante comunicar dudas antes de la próxima reunión para agilizar el proceso.
+- **Pruebas:** La aplicación debe estar completamente funcional y probada antes de la entrega.
+
+---
+
