@@ -43,6 +43,8 @@
 
 [Estrategías de prueba](https://docs.google.com/document/d/15zDqFgSFNWt160Nv32PwbLhYS_WpinvpeWhJPbwLfUI/edit?usp=sharing)
 
+[Inventario de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
+
 [Arquitectura sprint 1](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
 ## Sprint 2
