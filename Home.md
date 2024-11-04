@@ -39,6 +39,8 @@
 
 [Reunión Semana 3](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#semana-3)
 
+[Reunión Semana 4](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#semana-4)
+
 [Arquitectura sprint 1](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
 ## Sprint 2
