@@ -41,6 +41,8 @@
 
 [Reunión Semana 4](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#semana-4)
 
+[Estrategías de prueba](https://docs.google.com/document/d/15zDqFgSFNWt160Nv32PwbLhYS_WpinvpeWhJPbwLfUI/edit?usp=sharing)
+
 [Arquitectura sprint 1](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
 ## Sprint 2
