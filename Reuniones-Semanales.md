@@ -1,6 +1,3 @@
-
-***
-
 # Semana 1
 
 ## Sesión 1
@@ -74,8 +71,6 @@ La reunión finalizó a las 10:15 PM.
 ### **Objetivo de la reunión:**  
 Realizar la estimación de esfuerzo para las historias de usuario del proyecto de desarrollo de software para dispositivos móviles. Utilizando la técnica de Planning Poker, se discutió cada historia para asignar puntos de esfuerzo, considerando la complejidad y los recursos necesarios.
 
----
-
 ### Agenda de la Reunión
 
 1. **Introducción**
@@ -131,7 +126,7 @@ Aaron, José, Nicolás, Jerson
 ### Resumen de Temas Discutidos
 
 | **Tema**                               | **Descripción**                                                                                                                                                      |
-|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|---------------------------------------|------------------------------------------------------|
 | Revisión de la Clase Anterior          | **Tema Principal:** Patrón de arquitectura **Model-View-ViewModel (MVVM)** en Android.                                                                               |
 | Retrospectiva de la Fase de Inception  | **Acciones:**<br> - Realizar retrospectiva utilizando la plantilla **Starfish** o una **mesa de Scrum**.<br> - Herramientas sugeridas: **Miro**, **EasyRetro**.      |
 | Preparación del Primer Sprint          | **Entregables:**<br> - Crear el APK listo para instalar.<br> - Configurar el repositorio (README, tablero, wiki, **GitFlow**).<br> - Implementar historias de usuario.<br> - Elaborar estrategia de pruebas (casos de prueba, reportes). |
@@ -167,7 +162,7 @@ Se revisaron los requisitos para la entrega de esta semana, discutiendo principa
 ## Temas Principales
 
 | **Tema**                              | **Descripción**                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|---------------------------------------|---------------------------------|
 | **Entrega de Esta Semana**            | Requisitos para esta semana: aplicación con pruebas automatizadas, estrategia de pruebas documentada, diseño de arquitectura y README actualizado. El repositorio debe estar listo el domingo, etiquetado como `release` y en la rama principal. No se requiere envío adicional; la revisión será directa en el repositorio y cada miembro debe contribuir en el esquema de Gitflow.                                       |
 | **Pruebas Automatizadas con Espresso**| Debido a incompatibilidades con Jetpack Compose, no se usará Espresso Recorder. Se optará por pruebas programáticas con Espresso. Aarón compartirá recursos sobre cómo implementarlo en Compose y se harán ajustes para minimizar dependencias. Aunque se consideró Kraken como alternativa, el equipo prefirió Espresso por ser más familiar y contar con mayor soporte en la comunidad.                              |
 | **Estructura del Proyecto y Arquitectura** | La organización del código será en módulos y paquetes coherentes, siguiendo el patrón MVVM. Cada miembro desarrollará sus propios screens y view models manteniendo un acoplamiento bajo para facilitar el mantenimiento. La aplicación consumirá el API REST para implementar las historias de usuario, y las instrucciones del README deben ser suficientes para construir la aplicación localmente. |
@@ -192,3 +187,57 @@ Se revisaron los requisitos para la entrega de esta semana, discutiendo principa
 
 ---
 
+# Semana 5
+
+## Asistentes
+
+- **Nicolás**
+- **Jerson**
+- **Aaron**
+- **José**
+
+## Agenda
+
+1. Revisión de tareas y entregables actuales para la Iteración 2.
+2. Asignación y redistribución de tareas entre los miembros del equipo.
+3. Discusión sobre detalles de implementación del código.
+4. Planificación de la próxima reunión.
+
+## Desarrollo de la Reunión
+
+| **Tema**                                  | **Detalles**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+|-------------------------------------------|-----------------------------------------------|
+| **1. Revisión de Tareas y Entregables**   | **Entrega Semanal**: No hay entrega programada para esta semana.<br><br>**Actividades Individuales**: Realizar autoevaluaciones y retrospectivas de manera individual.<br><br>**Planeación Iteración 2**:<br>- Comparar las estimaciones de la Iteración 1 con la ejecución real.<br>- Crear una gráfica Burndown Chart manualmente utilizando los puntos de historia, ya que GitHub no soporta esta funcionalidad directamente.<br><br>**Requerimientos del Cliente**:<br>- Aplicar microoptimizaciones y buenas prácticas de desempeño.<br>- Utilizar herramientas como Android Lint y Android Profiler.<br>- Implementar hilos o corutinas para evitar errores de tipo ANR.<br>- Reducir el consumo de memoria.<br>- Perfilar la aplicación en al menos tres dispositivos móviles físicos diferentes (José ofrece probar en varios dispositivos disponibles).<br><br>**Entregables para Iteración 2**:<br>- Retrospectiva de la Iteración 1.<br>- APK con las 5 historias de usuario implementadas.<br>- Diseño y estrategia de pruebas.<br>- Artefactos de prueba y reportes de defectos.<br>- Análisis de desempeño de la aplicación. |
+| **2. Asignación y Redistribución de Tareas** | **Revisión del Tablero de GitHub**: Asegurar que todas las tareas estén actualizadas y asignadas correctamente.<br><br>**Asignaciones Originales**:<br>- **Aaron**: Tareas relacionadas con la HU05.<br>- **Jerson**: HU04.<br>- **José**: HU02.<br>- **Nicolás**: Inicialmente sin tareas asignadas.<br><br>**Redistribución de Tareas**:<br>- **Nicolás y Aaron**: Colaborarán en la HU05.<br> - **Aaron**: Crear la interfaz de usuario (pantalla).<br> - **Nicolás**: Desarrollar el ViewModel y la lógica asociada.<br>- **Jerson y José**: Colaborarán en la HU04.<br> - Trabajarán juntos en la pantalla de detalle de artistas y funcionalidades relacionadas.<br>- **Pruebas**:<br> - **Nicolás**: Realizar pruebas exploratorias y automatizadas para HU02 y HU04.<br> - Documentar cualquier bug encontrado creando un issue en GitHub antes de corregirlo para mantener la trazabilidad. |
+| **3. Detalles de Implementación del Código** | **José** explicó:<br>- Manejo de navegación entre pantallas usando Activities e Intents en Android con Kotlin.<br>- Pasar datos entre pantallas utilizando objetos Serializable.<br>- Uso de Companion Objects y funciones estáticas en Kotlin para mejorar la organización del código.<br>- Importancia de utilizar el ViewModel para la gestión de estado y manejo de datos.<br>- Recomendó revisar el Pull Request de ejemplo y ofreció ayuda para resolver dudas.<br><br>**Framework de Pruebas**:<br>- Confirmado uso de herramientas de prueba de Jetpack Compose en lugar de Espresso debido a la compatibilidad.<br><br>**Perfilamiento y Optimización**:<br>- Uso del Android Profiler para analizar el consumo de recursos.<br>- Evitar problemas de consumo excesivo de memoria y ANR. |
+| **4. Planificación de la Próxima Reunión** | **Próxima Reunión**: Sábado por la mañana para revisar el progreso y resolver dudas.<br><br>**Acciones Previas**:<br>- **Aaron** enviará la minuta de la reunión y el enlace al video procesado de la sesión.<br><br>**Disponibilidad de los Miembros**:<br>- Algunos miembros tienen compromisos personales en las próximas semanas. Se coordinarán ajustes en las tareas si es necesario.<br><br>**Comunicación y Recursos**:<br>- Mantener una comunicación fluida utilizando los canales habituales.<br>- **José** compartirá ejemplos de código y estará disponible para ayudar en temas de navegación y paso de datos entre pantallas. |
+
+## Acciones a Realizar
+
+- **Todos los miembros**:
+  - Completar las **autoevaluaciones** y **retrospectivas** individuales.
+  - Actualizar el **tablero de GitHub** con sus tareas y asegurarse de que las asignaciones estén claras.
+  - Documentar cualquier **bug** encontrado creando un **issue** en GitHub antes de solucionarlo.
+- **José**:
+  - Actualizar los **diagramas y la arquitectura** en el wiki de GitHub.
+  - Proporcionar asistencia en detalles de implementación de código según sea necesario.
+- **Nicolás**:
+  - Colaborar con **Aaron** en la **HU05**.
+  - Encargarse del **ViewModel** y la lógica de la historia de usuario asignada.
+  - Realizar las **pruebas exploratorias y automatizadas** para las historias **HU02** y **HU04**.
+- **Aaron**:
+  - Enviar la **minuta de la reunión** y el **video procesado** a todo el equipo.
+  - Colaborar con **Nicolás** en la **HU05**.
+  - Desarrollar la **interfaz de usuario** (pantalla) para la historia de usuario asignada.
+- **Jerson**:
+  - Colaborar con **José** en la **HU04**.
+  - Enfocarse en la **pantalla de detalle de artistas** y funcionalidades relacionadas.
+- **José y Jerson**:
+  - Trabajar juntos en la implementación de la **HU04**.
+
+## Próxima Reunión
+
+- **Fecha**: sábado, 9 de noviembre de 2024
+- **Hora**: En la mañana (hora exacta por definir)
+
+---
