@@ -12,4 +12,11 @@
 
 # Iteración 2
 
+## Vista componente conector
+![image](https://github.com/user-attachments/assets/24a84045-daaa-4ea5-b9a1-64d73b21f153)
+
+## Diagrama de clases
+![image](https://github.com/user-attachments/assets/e2196832-352d-4408-abbd-7ea60b125474)
+
+
 # Iteración 3
