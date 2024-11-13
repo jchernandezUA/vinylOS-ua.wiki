@@ -50,7 +50,27 @@
 ## Sprint 2
 
 [Reunión Semana 3](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanal#semana-5)
+
 [Arquitectura sprint 2](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
+
+### Micro optimizaciones
+
+[Android Lint](https://developer.android.com/studio/write/lint?hl=es-419)
+
+Se agregó al proyecto el archivo de configuración para [lint](https://github.com/jchernandezUA/vinylOS-ua/blob/main/lint.xml)
+
+Y localmente se puede correr de la siguiente forma
+
+Windows
+`gradlew lint`
+
+Linux, MacOS
+`./gradlew lint`
+
+De igual forma se agregó como un step para el workflow [develop](https://github.com/jchernandezUA/vinylOS-ua/blob/main/.github/workflows/develop.yml) por lo que si no encuentra algún warning o error generará un error en la integración y un reporte para sus correcciones.
+
+
+### Resultados de la estrategia de pruebas
 
 
 ## Sprint 3
