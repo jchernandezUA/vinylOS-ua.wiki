@@ -241,3 +241,51 @@ Se revisaron los requisitos para la entrega de esta semana, discutiendo principa
 - **Hora**: En la mañana (hora exacta por definir)
 
 ---
+
+# Semana 6
+
+**Fecha:** 15 de noviembre, 8:00 PM  
+**Asistentes:** Aarón, José, Jerson, Nicolás
+
+
+## Agenda:
+
+1. **Revisión de tareas y progreso**
+   - Actualización sobre el estado de las tareas asignadas.
+   - Verificación de asignaciones y responsabilidades.
+
+2. **Discusión de problemas técnicos**
+   - Navegabilidad desde el listado de artistas al detalle.
+   - Pruebas y visualización sin navegabilidad.
+   - Errores al cargar datos del servidor.
+
+3. **Planificación de entregables**
+   - Fechas límite y organización del trabajo pendiente.
+   - Preparación para pruebas automatizadas y manuales.
+
+4. **Asignación de nuevas tareas**
+   - Reasignación de tareas para agilizar el progreso.
+   - Colaboración entre miembros del equipo.
+
+## Desarrollo de la Reunión:
+
+| **Sección**                      | **Participantes**     | **Detalles**                                                                                                                                                                                                                                                       |
+|----------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Revisión de tareas y progreso** | José, Nicolás         | - José estaba asignado a crear pantallas del detalle de artista.<br>- Nicolás no recordaba asignación, se ofreció para realizarla.<br>- Revisión de tareas en ToDo, pocos movimientos, se solicitó actualización.                                                      |
+| **Discusión de problemas técnicos** | José, Jerson          | - José mostró cómo probar el detalle del artista sin navegabilidad usando previews.<br>- Problema de datos que se borran del servidor, José reinicia consola para recargar.<br>- Jerson reportó error "parameter specified has no value", José ofreció ayuda.          |
+| **Planificación de entregables**   | Todo                  | - Necesidad de apurarse debido a fecha límite.<br>- José estará fuera el domingo, espera tener tareas casi terminadas.<br>- Plan para pruebas automatizadas y manuales tras implementaciones.                                                                       |
+| **Asignación de nuevas tareas**    | Nicolás, José         | - Nicolás asumirá la tarea de navegabilidad (Historia 40).<br>- José podría trabajar en la misma rama que Jerson para pruebas.<br>- Dependencia de finalización de tareas de implementación.                                                                         |
+
+## Acuerdos y Próximos Pasos:
+
+- **Nicolás** trabajará en la navegabilidad desde el listado de artistas al detalle y actualizará su progreso.
+- **Jerson** y **José** coordinarán para integrar sus partes y realizar las pruebas necesarias.
+- **José** revisará el problema de los datos del servidor que se borran y mantendrá al equipo informado.
+- Todos los miembros actualizarán el estado de sus tareas en la lista de "ToDo" y continuarán con las implementaciones pendientes.
+- Se planificará una sesión para realizar pruebas exploratorias y manuales antes de la fecha límite.
+
+### Cierre
+
+La reunión concluyó con un acuerdo general sobre los pasos a seguir y con el compromiso de los miembros de avanzar en sus respectivas tareas para cumplir con los plazos establecidos.
+
+---
