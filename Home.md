@@ -96,6 +96,11 @@ De igual forma se agregó como un step para el workflow [develop](https://github
 
 [Inventario de pruebas exploratorias sprint-2](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
 
+[Pruebas E2E Con Compose Rules](https://github.com/jchernandezUA/vinylOS-ua/tree/main/app/src/androidTest/java/com/uniandes/vynilos)
+
+Como correr las pruebas:
+
+[Aquí](https://github.com/jchernandezUA/vinylOS-ua/tree/main/app/src/androidTest/java/com/uniandes/vynilos) se encuentra la forma de correr las pruebas
 
 [Perfilamiento](https://github.com/jchernandezUA/vinylOS-ua/wiki/Perfilamiento) 
 
