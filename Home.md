@@ -83,9 +83,6 @@ Status despúes de micro optimizaciones:
 
 Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como error por nomenclatura.
 
-
-
-
 Windows
 `gradlew lint`
 
@@ -98,6 +95,10 @@ De igual forma se agregó como un step para el workflow [develop](https://github
 ### Resultados de la estrategia de pruebas
 
 [Inventario de pruebas exploratorias sprint-2](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
+
+
+[Perfilamiento](https://github.com/jchernandezUA/vinylOS-ua/wiki/Perfilamiento) 
+
 
 
 ## Sprint 3
