@@ -19,6 +19,7 @@ Adreno 730, optimizada para gráficos avanzados y gaming de alta calidad.
 
 
 
+
 ### Ejes:
 - En el eje vertical (izquierdo) tienes el consumo de memoria (en MB).
 - En el eje horizontal tienes el tiempo transcurrido.
@@ -47,14 +48,16 @@ HUO1 y H02 - Albúm
 Teléfono 1
 ![Screenshot 2024-11-17 at 9 56 34 p m](https://github.com/user-attachments/assets/95d59adb-c1dc-4e53-afd8-0818c1b94ab1)
 
+Teléfono 2
 
+![Screenshot 2024-11-17 at 10 36 18 p m](https://github.com/user-attachments/assets/9c3cdf4b-94d9-432f-9080-b18861eaa9cc)
 
+Teléfono 3
+![Screenshot 2024-11-17 at 10 41 37 p m](https://github.com/user-attachments/assets/97d5eb90-db7c-4fe3-9e8e-0f46e4da6529)
 
-En esta tabla, algunos detalles relevantes:
-
-float[] (Array de flotantes): Ocupa la mayor cantidad de memoria en el heap (2,959,139 bytes).
-Object[] y byte[]: También tienen un uso considerable en términos de tamaño total.
-Componentes relacionados con Compose como LayoutNode y LayoutModifierNodeCoordinator también ocupan memoria significativa, lo cual es normal en aplicaciones que usan Jetpack Compose.
+- float[] (Array de flotantes): Ocupa la mayor cantidad de memoria en el heap (2,959,139 bytes).
+- Object[] y byte[]: También tienen un uso considerable en términos de tamaño total.
+- Componentes relacionados con Compose como LayoutNode y LayoutModifierNodeCoordinator también ocupan memoria significativa, lo cual es normal en aplicaciones que usan Jetpack Compose.
 
 Posible Análisis:
 
@@ -71,6 +74,14 @@ H03 y H04 - Artistas
 Teléfono 1
 
 ![image](https://github.com/user-attachments/assets/df70a2db-4621-4f31-87ab-315b8c5f3a09)
+
+Teléfono 2
+
+![Screenshot 2024-11-17 at 10 37 55 p m](https://github.com/user-attachments/assets/77307496-a526-44ba-85f7-acefbb9ff8a2)
+
+Teléfono 3
+![Screenshot 2024-11-17 at 10 43 02 p m](https://github.com/user-attachments/assets/03dbda31-c4ae-475c-a64b-fa0ccc5daa1a)
+
 
 - Crecimiento controlado: La gráfica muestra que el consumo de memoria tiene un crecimiento más gradual comparado con la anterior captura. El uso del heap es más estable, lo que sugiere que este flujo tiene mejor manejo de memoria.
 - Recolección de basura (GC): Hay puntos en los que la memoria asignada disminuye (marcados con íconos de bote de basura). Esto indica que el Garbage Collector está funcionando correctamente.
@@ -98,7 +109,12 @@ HU05
 
 Teléfono 1
 ![Screenshot 2024-11-17 at 10 10 11 p m](https://github.com/user-attachments/assets/df8586e0-f8d5-4fae-8211-c9c2b49c8b6d)
+Teléfono 2
+![Screenshot 2024-11-17 at 10 39 21 p m](https://github.com/user-attachments/assets/e3f8e921-c52b-4406-acaf-f4f55090b126)
 
+Teléfono 3:
+
+![Screenshot 2024-11-17 at 10 44 03 p m](https://github.com/user-attachments/assets/df8245db-e43e-4c56-be60-5e2076f8af82)
 
 Gráfica de Consumo de Memoria
 
