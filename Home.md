@@ -53,6 +53,17 @@
 
 [Arquitectura sprint 2](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
+### Reflexión Iteración 1
+
+Puntos comprometidos: 14
+Puntos cumplidos: 14
+
+Burndown chart
+
+![Screenshot 2024-11-17 at 9 23 14 p m](https://github.com/user-attachments/assets/54f73f54-b227-46b9-8214-52b400eeb45d)
+
+![Screenshot 2024-11-17 at 9 27 07 p m](https://github.com/user-attachments/assets/20a46869-165e-4262-a8ae-0fa8f31f3045)
+
 ### Micro optimizaciones
 
 [Android Lint](https://developer.android.com/studio/write/lint?hl=es-419)
@@ -60,6 +71,20 @@
 Se agregó al proyecto el archivo de configuración para [lint](https://github.com/jchernandezUA/vinylOS-ua/blob/main/lint.xml)
 
 Y localmente se puede correr de la siguiente forma
+
+Status antes de optimización:
+
+![Screenshot 2024-11-17 at 9 29 32 p m](https://github.com/user-attachments/assets/b25f971b-4026-43b1-801b-e4b10347b16f)
+
+Status despúes de micro optimizaciones:
+
+![Screenshot 2024-11-17 at 9 48 43 p m](https://github.com/user-attachments/assets/eccd912e-bc53-4a52-9368-febb9550ed54)
+
+
+Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como error por nomenclatura.
+
+
+
 
 Windows
 `gradlew lint`
