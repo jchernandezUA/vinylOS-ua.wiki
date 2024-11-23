@@ -289,3 +289,67 @@ Se revisaron los requisitos para la entrega de esta semana, discutiendo principa
 La reunión concluyó con un acuerdo general sobre los pasos a seguir y con el compromiso de los miembros de avanzar en sus respectivas tareas para cumplir con los plazos establecidos.
 
 ---
+
+# Semana 7
+
+**Fecha:** Miércoles, 20 de noviembre  
+**Asistentes:** José, Nicolás, Aaron
+
+## Desarrollo de la Reunión
+
+| **Agenda**                      | **Descripción**                                                                                                                                                                                                                             |
+|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1. Revisión del Sprint Actual**    | - **José** mencionó que en el sprint anterior algunos trabajos se completaron tarde, trabajando hasta el domingo en la noche.<br>- Se reconoció la necesidad de realizar una retrospectiva para analizar lo ocurrido y evitar situaciones similares en el futuro. |
+| **2. Planificación del Próximo Sprint** | - Se acordó finalizar el sprint actual durante esta semana.<br>- Se discutió la posibilidad de agregar historias de usuario adicionales la próxima semana para obtener puntos extra.<br>- El objetivo es evitar trabajar contra el tiempo y poder laborar de manera más tranquila. |
+| **3. Asignación de Historias de Usuario** | - **Nicolás** implementará la historia de usuario para agregar comentarios a un álbum.<br>- **Aaron** se encargará de la historia de usuario para asociar tracks a un álbum.<br>- **José** continuará trabajando en la creación de álbumes y ajustes para soportar coleccionistas en la aplicación.<br>- Se sugirió que **Jerson** podría encargarse de la pantalla de detalle del coleccionista. |
+| **4. Requisitos de Pruebas y Documentación** | - **Documentación a incluir:**<br>  - Diseño de la arquitectura.<br>  - Estrategia de pruebas y artefactos, incluyendo pruebas exploratorias y revisión de accesibilidad.<br>  - Micro-optimizaciones y reportes de perfilamiento de desempeño.<br>  - Documentación en la wiki, incluyendo buenas prácticas para consumo de memoria y accesibilidad.<br>- **Pruebas a considerar:**<br>  - Pruebas de reconocimiento aleatorias y exploratorias.<br>  - Revisión de accesibilidad.<br>  - Reportes de accesibilidad con el Accessibility Scanner. |
+| **5. Resolución de Problemas Técnicos** | - **José** mencionó problemas con Git y el script de release, que tuvo que modificar para resolver los inconvenientes.<br>- Se requiere revisar por qué está fallando el merge completo.<br>- **Nicolás** debe resolver por qué las pruebas no se están ejecutando correctamente. |
+
+## Acciones a Realizar
+
+- **Nicolás:**
+  - Implementar la historia de usuario para agregar comentarios a un álbum.
+  - Diseñar la interfaz y flujo de la funcionalidad.
+  - Asegurar la inclusión de pruebas y documentación necesarias.
+  - Resolver problemas relacionados con la ejecución de pruebas.
+
+- **Aaron:**
+  - Implementar la historia de usuario para asociar tracks a un álbum.
+  - Ajustar la historia según los endpoints disponibles en la API.
+  - Diseñar la interfaz y garantizar la inclusión de pruebas y documentación.
+
+- **José:**
+  - Continuar con la creación de álbumes y soporte para coleccionistas.
+  - Compartir el enlace de la arquitectura para actualizaciones del equipo.
+  - Asistir a Nicolás y Aarón en caso de dudas técnicas.
+  - Revisar y mejorar el script de release en Git.
+
+- **Jerson:**
+  - Implementar la pantalla de detalle del coleccionista.
+  - Trabajar en la duplicación de la pantalla de artista para coleccionistas.
+  - Integrar la funcionalidad de agregar álbumes y comentarios en la pantalla de detalle.
+
+- **Equipo:**
+  - Realizar una retrospectiva del sprint anterior para identificar áreas de mejora.
+  - Actualizar la wiki con documentación sobre buenas prácticas de memoria y accesibilidad.
+  - Incluir reportes de perfilamiento y accesibilidad en cada historia de usuario.
+  - Revisar y mejorar la estrategia de pruebas, incluyendo pruebas exploratorias y aleatorias.
+
+## Próxima Reunión
+
+- **Fecha y Hora:** Por determinar.
+- **Agenda Propuesta:**
+  - Revisar el progreso de las historias asignadas.
+  - Resolver obstáculos o problemas surgidos.
+  - Planificar la finalización de las entregas del sprint.
+
+---
+
+## Comentarios Finales
+
+  - Se enfatizó la importancia de terminar todo el trabajo el sábado para evitar contratiempos.
+  - Se destacó la disposición de ayudar mutuamente en cualquier inconveniente que surja durante el desarrollo.
+  - Se animó a mantener una comunicación abierta para resolver rápidamente cualquier conflicto o duda técnica.
+
+---
+
