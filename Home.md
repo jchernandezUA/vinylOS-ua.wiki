@@ -107,3 +107,37 @@ Como correr las pruebas:
 
 
 ## Sprint 3
+
+
+### Agilidad
+
+[Retro Sprint 2](https://easyretro.io/publicboard/GojAETTB3MRpmIO2MQ72vAwiAQZ2/8c1076ea-376e-409d-b8fb-3284172b6bf1)
+
+[Reunión Semanal 7]()
+
+### Documentación
+
+[Diseño de arquitectura]()
+
+Estimación Sprint 2
+
+Burndown Chart
+
+Micro optimizaciones.
+
+Se continuó con el proceso anterior y los mismos scripts previo a la compilacion
+https://github.com/jchernandezUA/vinylOS-ua/wiki/Home/_edit#micro-optimizaciones
+ 
+[Perfilamiento](https://github.com/jchernandezUA/vinylOS-ua/wiki/Perfilamiento) 
+
+[Reporte de accesibilidad]()
+
+### Resultados de la estrategia de pruebas
+
+[Inventario de pruebas exploratorias sprint-2](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
+
+[Pruebas E2E Con Compose Rules](https://github.com/jchernandezUA/vinylOS-ua/tree/main/app/src/androidTest/java/com/uniandes/vynilos)
+
+Como correr las pruebas:
+
+[Aquí](https://github.com/jchernandezUA/vinylOS-ua/tree/main/app/src/androidTest/java/com/uniandes/vynilos) se encuentra la forma de correr las pruebas
