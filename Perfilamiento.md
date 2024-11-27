@@ -59,6 +59,7 @@ Teléfono 2
 Teléfono 3
 ![Screenshot 2024-11-17 at 10 41 37 p m](https://github.com/user-attachments/assets/97d5eb90-db7c-4fe3-9e8e-0f46e4da6529)
 
+
 - float[] (Array de flotantes): Ocupa la mayor cantidad de memoria en el heap (2,959,139 bytes).
 - Object[] y byte[]: También tienen un uso considerable en términos de tamaño total.
 - Componentes relacionados con Compose como LayoutNode y LayoutModifierNodeCoordinator también ocupan memoria significativa, lo cual es normal en aplicaciones que usan Jetpack Compose.
@@ -142,58 +143,62 @@ Esta tendencia persiste en los otros flujos. Este tipo genérico puede deberse a
 
 # HU07
 
+Telefono 1
 ![Screenshot 2024-11-27 at 3 51 19 p m](https://github.com/user-attachments/assets/3721bf3a-c17d-40d8-9c11-59bc361d0bde)
 
+Telefono 2
+
+![Screenshot 2024-11-27 at 4 34 43 p m](https://github.com/user-attachments/assets/c2aa58b4-9fd9-4c0f-911c-1abf6c9e0aac)
 
 
+Telefono 3
+![Screenshot 2024-11-27 at 4 30 26 p m](https://github.com/user-attachments/assets/7c368c6c-8efc-4385-871b-baa95e9a3742)
 
-Análisis del Comportamiento Observado
-Crecimiento Gradual de Memoria:
 
-En la gráfica se observa un crecimiento cíclico del uso de memoria, probablemente debido a asignaciones temporales que son limpiadas por el recolector de basura (GC).
-Sin embargo, el consumo general de memoria parece mantenerse estable, indicando que el GC está funcionando adecuadamente y no hay evidencia clara de una fuga de memoria significativa.
-Número de Asignaciones Elevado:
+Gráfica de Consumo de Memoria
 
-Algunas clases como Object[], int[], y String tienen un alto número de asignaciones, lo que sugiere que se están creando muchos objetos de forma repetitiva durante la ejecución.
-Esto podría deberse a cálculos redundantes, recreación de vistas o estructuras de datos innecesarias.
-Persistencia de Objetos de Android Compose:
+- La gráfica muestra el uso total de memoria (234.4 MB), dividida entre Java (24.9 MB), nativa (119.2 MB), gráficos (2.3 MB), y otras categorías. 
+- Hay un patrón cíclico en el consumo de memoria, con picos y descensos regulares, indicando que el recolector de basura (GC) está liberando memoria de manera periódica.
+- Aunque la memoria se limpia cíclicamente, el consumo promedio se mantiene en niveles altos, lo cual podría generar problemas en dispositivos con poca memoria disponible.
 
-Los objetos relacionados con Compose, como LayoutNode, SemanticsNode, y InnerNodeCoordinator, tienen asignaciones considerables pero no parecen ser liberados con la frecuencia esperada.
-Esto puede ocurrir si los componentes de UI no se eliminan correctamente o si hay composiciones innecesarias.
-Eventos del Ciclo de Vida:
+La línea discontinua marca las asignaciones acumuladas (~496,372 asignaciones), mostrando que la app realiza asignaciones intensivas.
 
-Se observan transiciones de actividades como AddAlbumActivity y MainActivity. Es importante garantizar que las actividades y recursos asociados (como listeners o servicios) sean liberados correctamente durante estos cambios.
-Acciones para Mejorar el Rendimiento
-Reducir Asignaciones Redundantes:
+Tabla de Memoria
 
-Reutilizar objetos donde sea posible. Por ejemplo, usar pools de objetos para objetos como arreglos (int[]) o estructuras temporales que son reutilizables.
-Analizar operaciones que asignen objetos frecuentemente, como la manipulación de cadenas (String), y reemplazarlas con estructuras más eficientes como StringBuilder.
-Optimizar Componentes de UI (Jetpack Compose):
+Principales clases asignadas:
+- Object[]: 305,738 asignaciones y un total de 17.3 MB en memoria.
+- int[]: 60,149 asignaciones ocupando 2.1 MB.
+- String: 19,613 asignaciones, ocupando ~1.25 MB.
+- Objetos de Jetpack Compose (LayoutNode, SemanticsNode, InnerNodeCoordinator): Persisten con asignaciones altas y consumo constante (~325 KB por clase).
+- El bajo número de desasignaciones en algunas clases (como String o int[]) sugiere que estos objetos permanecen en uso por más tiempo del necesario o no se liberan eficientemente.
 
-Revisar composiciones innecesarias que podrían estar generando objetos adicionales como LayoutNode y SemanticsNode.
-Usar herramientas como Compose Metrics para analizar recomposiciones excesivas e identificar componentes que necesitan ser optimizados con remember o derivedStateOf.
-Gestionar Recursos Durante Transiciones:
+Objetos Destacados
 
-Asegurarse de que las actividades liberen recursos en métodos del ciclo de vida como onDestroy(). Esto incluye:
-Cancelar coroutines si se utilizan en ViewModels o actividades.
-Desregistrar listeners o receptores (como BroadcastReceiver).
-Verificar que los objetos pesados no persistan en memoria innecesariamente.
-Monitoreo de Fugas de Memoria:
+-Object[] Utilizado comúnmente para almacenar datos en colecciones como ArrayList o HashMap. 
+Las asignaciones son muy altas (305,738), lo que indica un uso intensivo.
+- int[] y float[]: Probablemente asociados con cálculos gráficos o estructuras de datos utilizadas frecuentemente.
 
-Usar herramientas como LeakCanary para detectar y depurar posibles fugas de memoria que no son evidentes en este análisis, especialmente en componentes relacionados con Compose.
-Optimización del GC:
+- Objetos de Jetpack Compose (LayoutNode, SemanticsNode): Estos objetos parecen persistir incluso cuando no deberían, posiblemente debido a composiciones excesivas.
+- Cadenas (String): Las cadenas son utilizadas ampliamente, pero su alta cantidad de asignaciones puede deberse a transformaciones repetitivas, como formateos.
 
-Si bien el GC parece estar trabajando correctamente, reducir la cantidad de objetos asignados puede mejorar el rendimiento general y reducir pausas del GC.
-Revisar operaciones intensivas que se ejecutan en ciclos (por ejemplo, animaciones, cálculos o procesamiento en segundo plano).
-Análisis y Pruebas de Escenarios Específicos:
+Acciones de Mejora:
 
-Realizar pruebas bajo escenarios específicos que simulen el uso real de los usuarios, como navegar entre actividades repetidamente o realizar tareas pesadas.
-Comparar el consumo de memoria entre sesiones largas para detectar acumulación progresiva.
-Herramientas y Estrategias Recomendadas
-Memory Profiler: Usar el Heap Dump en el Profiler para identificar qué objetos persisten en memoria después de las actividades principales.
+Acciones de Mejora:
+- Reducir asignaciones innecesarias: Identificar procesos que crean objetos repetidamente (como vistas, cadenas de texto, o datos temporales) y reutilizar objetos en lugar de crear nuevos.
+- Minimizar cargas iniciales: Implementar lazy loading para diferir la creación de objetos pesados (como vistas o listas largas) hasta que sean estrictamente necesarios.
+Analizar el comportamiento del GC: Usar el Profiler para evaluar cómo y cuándo se activa el recolector de basura para ajustar el uso de memoria y reducir pausas.
 
-Benchmarking: Medir el impacto de los cambios en la memoria y el rendimiento con herramientas como Jetpack Benchmark.
+Optimización de datos primitivos:
 
-ProGuard/R8: Asegurar que la configuración de ProGuard/R8 esté optimizada para minimizar el tamaño de las clases y eliminar código innecesario en builds de producción.
+- Usar estructuras de datos más eficientes, como SparseArray en lugar de HashMap para evitar uso excesivo de int[] o Object[].
+Evitar conversiones innecesarias de datos (por ejemplo, evitar transformar números en cadenas repetidamente).
+Optimización de cadenas (String):
+
+- Minimizar la creación de cadenas temporales en cálculos o logs repetitivos.
+Usar StringBuilder en lugar de concatenaciones en bucles o procesos iterativos.
+Optimización de objetos de Compose:
+
+- Revisar el uso de recomposiciones innecesarias. Usar remember o key para evitar regenerar nodos de UI.
+Analizar si las instancias de nodos de Compose (como LayoutNode o SemanticsNode) están correctamente limpiadas tras cambios de estado o navegación.
 
 
