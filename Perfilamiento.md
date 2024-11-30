@@ -274,7 +274,7 @@ Acciones a Tomar:
 - Implementar Mecanismos de Limpieza: Asegurarse de liberar los recursos (como bitmaps, conexiones de base de datos, etc.) cuando ya no sean necesarios.
 
 
-#HU09
+# HU09
 
 Telefono 1:
 ![image](https://github.com/user-attachments/assets/7901b3cb-a798-4aa9-a115-4c39916e3023)
