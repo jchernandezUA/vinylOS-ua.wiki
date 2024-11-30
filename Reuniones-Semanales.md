@@ -353,3 +353,44 @@ La reunión concluyó con un acuerdo general sobre los pasos a seguir y con el c
 
 ---
 
+# Semana 8
+
+**Fecha:** Viernes, 29 de noviembre  
+**Asistentes:** José, Nicolás, Jerson, Aaron
+
+## Desarrollo de la Reunión
+
+| **Agenda**                      | **Descripción**                                                                                                                                                                                                                             |
+|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1. Revisión del Sprint Actual**    | - **José** mencionó y enfatizo en los problemas que se tuvo durante integración del codigo<br>- realizó recomendaciones acerca de la importancia de trabajar adecuadamente en la integración continua, adicionalmente se revisó las ejecuciones de las pruebas automatizadas.|
+| **2. Planificación Finalizar Sprint** | - Se acordó realizar la entrega antes del medio día.<br>- Se discutio y se revisó sobre las actividades que hace falta para finalizar el sprint de manera correcta. |
+| **3. Revisión de actividades faltantes** | - se hace una lista de las actividades que hace falta por hacer a nivel de documentación en la wiki, dado que la aplicación a nivel de implementación ya se encuentra lista, se lista actividades de revisión de código en pares y ejecución de pruebas automatizadas ya finalizadas y la integración correcta en la rama develop. |
+
+| **5. Reunión para realizar entrega** | - Se hace un acuerdo en equipo para hacer una sesión de entrega y así comparar con la rúbrica. |
+
+## Acciones a Realizar
+
+- **Nicolás:**
+  - Realizar revisión de rúbirica y definir las tareas.
+  - Realizar pruebas manuales.
+  - Asegurar que se genere las pruebas correctamente
+  - Resolver problemas relacionados con la ejecución de pruebas.
+
+- **José:**
+  - Revisar la internacionalización
+  - Revisar y mejorar el script de release en Git.
+  - Generar release de última entrega.
+
+- **Jerson:**
+  - Finalizar la pantalla de detalle del coleccionista.
+  - Apoyo en las actividades al Compañero Nicolas
+  - Apoyo en las pruebas de perfilamiento.
+
+- **Equipo:**
+  - ültima sesión para realizar entrega final del proyecto.
+
+
+---
+
+
+
