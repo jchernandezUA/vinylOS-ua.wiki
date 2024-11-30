@@ -127,6 +127,17 @@ Micro optimizaciones.
 
 Se continuó con el proceso anterior y los mismos scripts previo a la compilacion
 https://github.com/jchernandezUA/vinylOS-ua/wiki/Home/_edit#micro-optimizaciones
+
+Se aplicaron micro optimizaciones al final del desarrollo 
+Antes: 
+<img width="1440" alt="Screenshot 2024-11-30 at 2 02 20 a m" src="https://github.com/user-attachments/assets/e36177ab-620e-49ca-ba09-103236fb2af3">
+
+Después:
+<img width="1440" alt="Screenshot 2024-11-30 at 2 44 12 a m" src="https://github.com/user-attachments/assets/f7c7ba04-9947-404f-8773-d982c92ff0d6">
+
+
+Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como error por nomenclatura.
+
  
 [Perfilamiento](https://github.com/jchernandezUA/vinylOS-ua/wiki/Perfilamiento) 
 
