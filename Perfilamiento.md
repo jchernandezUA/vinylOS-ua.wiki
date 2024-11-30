@@ -141,6 +141,42 @@ Esta tendencia persiste en los otros flujos. Este tipo genérico puede deberse a
 
 - Cleaner (sun.misc): Este objeto está asociado con la limpieza de recursos.
 
+# HU06
+
+Teléfono 1
+<img width="1402" alt="Screenshot 2024-11-30 at 2 57 37 a m" src="https://github.com/user-attachments/assets/94d1fd0b-021f-4d69-a53c-6a97348560f9">
+
+Teléfono 2
+<img width="1402" alt="Screenshot 2024-11-30 at 3 04 11 a m" src="https://github.com/user-attachments/assets/e01a1fa3-231a-4d7b-be87-6f38b32aef2b">
+
+Teléfono 3
+<img width="1402" alt="Screenshot 2024-11-30 at 3 04 53 a m" src="https://github.com/user-attachments/assets/83b63c3a-cf22-46f0-a348-1899f4ddf76d">
+
+
+Gráfica de Consumo de Memoria
+
+La gráfica muestra un consumo de memoria relativamente estable a lo largo del tiempo, con algunos picos ocasionales.
+Componentes Principales: La mayor parte de la memoria es consumida por "Others" (otros), seguido de Java y Native. Esto sugiere que podría haber objetos o estructuras de datos no identificados que están ocupando un espacio significativo.
+Fugas de Memoria Potenciales: Los picos en la gráfica podrían indicar fugas de memoria, es decir, situaciones en las que objetos ya no necesarios no están siendo liberados por el recolector de basura.
+
+Tabla de Memoria
+
+Objetos Dominantes: Los objetos que más memoria consumen son app heap, float, byte, String, y varios arrays.
+ArrayLists: La presencia de numerosos ArrayLists sugiere que se están utilizando para almacenar grandes cantidades de datos. Esto puede ser eficiente para algunas operaciones, pero si no se gestionan correctamente pueden llevar a un consumo excesivo de memoria.
+Objetos Destacados y Acciones de Mejora:
+
+- app heap: Este es un término general y podría referirse a una variedad de objetos. Es importante investigar más a fondo para identificar qué objetos específicos están incluidos aquí.
+- float, byte, String: Estos tipos de datos primitivos y objetos String suelen ser comunes en aplicaciones. Sin embargo, si se están creando una gran cantidad de objetos pequeños, puede ser útil implementar mecanismos de reutilización o almacenamiento en caché para reducir el consumo de memoria.
+
+Acciones de Mejora Generales:
+
+- Profiling Continuo: Utilizar el perfilador de memoria de forma regular para monitorear el consumo de memoria y detectar problemas a tiempo.
+- Análisis de Código: Revisar el código en busca de posibles fugas de memoria, uso ineficiente de objetos y oportunidades de optimización.
+- Herramientas de Análisis: Utilizar herramientas de análisis de código estático para identificar problemas potenciales.
+- Pruebas de Estrés: Realizar pruebas de estrés para simular cargas de trabajo pesadas y evaluar el comportamiento de la aplicación bajo presión.
+- Optimización de Imágenes y Recursos: Reducir el tamaño de las imágenes y otros recursos para disminuir el consumo de memoria.
+- Limpieza de Recursos: Asegurarse de liberar los recursos (como bitmaps, conexiones de base de datos, etc.) cuando ya no sean necesarios.
+
 # HU07
 
 Telefono 1
