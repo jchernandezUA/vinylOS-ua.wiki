@@ -20,3 +20,6 @@
 
 
 # Iteración 3
+
+## Vista componente conector
+![DiagramaComponentesCiclo3-2](https://github.com/user-attachments/assets/696a6887-491d-4b61-8f92-d6b6ae88d64a)
