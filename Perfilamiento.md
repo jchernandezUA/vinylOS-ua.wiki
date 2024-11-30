@@ -17,9 +17,33 @@ GPU:
 Adreno 730, optimizada para gráficos avanzados y gaming de alta calidad.
 
 
-### Teléfono 2
-
 ### Telefono 3
+
+Microsoft Surface Duo
+RAM:
+6 GB de RAM LPDDR4X.
+
+Almacenamiento interno:
+Variantes de 128 GB y 256 GB.
+Tecnología UFS 3.0 para buenas velocidades de lectura y escritura, pero no tan rápida como UFS 3.1 o UFS 4.0.
+
+Procesador:
+Chipset: Qualcomm Snapdragon 855, un procesador de gama alta de la generación anterior, diseñado para smartphones premium.
+GPU: Adreno 640, optimizada para gráficos decentes, pero no tan potente como las versiones más recientes de Adreno.
+
+### Teléfono 2
+Oneplus 12
+RAM:
+12 GB de RAM LPDDR5.
+
+Almacenamiento interno:
+Variantes de 128 GB, 256 GB y 512 GB.
+Tecnología UFS 4.0 para velocidades de lectura y escritura más rápidas que UFS 3.1.
+
+Procesador:
+Chipset: Qualcomm Snapdragon 8 Gen 3 (última versión del procesador de gama alta de Qualcomm).
+GPU: Adreno 740, optimizada para gráficos avanzados y experiencias de gaming de alta calidad.
+
 
 
 ## Gráfica
@@ -241,6 +265,13 @@ Analizar si las instancias de nodos de Compose (como LayoutNode o SemanticsNode)
 Teléfono 1:
 ![image](https://github.com/user-attachments/assets/510ea5ac-3c6f-484e-bd3b-4aa7f0567b83)
 
+Telefono 2:
+<img width="1402" alt="Screenshot 2024-11-30 at 3 18 25 a m" src="https://github.com/user-attachments/assets/04c31aca-6386-495a-8a26-7eca60890cc3">
+
+Telefono 3:
+<img width="1402" alt="Screenshot 2024-11-30 at 3 19 31 a m" src="https://github.com/user-attachments/assets/6b12bec5-76ed-4831-89a4-27af3b3a7789">
+
+
 
 Análisis de la Gráfica:
 
@@ -278,6 +309,12 @@ Acciones a Tomar:
 
 Telefono 1:
 ![image](https://github.com/user-attachments/assets/7901b3cb-a798-4aa9-a115-4c39916e3023)
+
+Teléfono 2
+<img width="1402" alt="Screenshot 2024-11-30 at 2 57 37 a m" src="https://github.com/user-attachments/assets/37dd766f-c084-4f59-95dc-839e7fa2ee5b">
+
+Telefono 3
+<img width="1402" alt="Screenshot 2024-11-30 at 3 16 57 a m" src="https://github.com/user-attachments/assets/0bd11737-0d34-4cc7-9b9b-8d66236c8304">
 
 
 Análisis de la Gráfica:
