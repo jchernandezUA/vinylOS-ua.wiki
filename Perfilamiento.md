@@ -236,4 +236,78 @@ Optimización de objetos de Compose:
 - Revisar el uso de recomposiciones innecesarias. Usar remember o key para evitar regenerar nodos de UI.
 Analizar si las instancias de nodos de Compose (como LayoutNode o SemanticsNode) están correctamente limpiadas tras cambios de estado o navegación.
 
+# HU08
+
+Teléfono 1:
+![image](https://github.com/user-attachments/assets/510ea5ac-3c6f-484e-bd3b-4aa7f0567b83)
+
+
+Análisis de la Gráfica:
+
+La gráfica muestra un crecimiento constante en el consumo de memoria, con algunos picos pronunciados. Esto sugiere que podría haber una fuga de memoria o un uso ineficiente de los recursos.
+Picos de Memoria: Los picos más altos indican momentos en los que la aplicación está utilizando una cantidad significativa de memoria, posiblemente debido a operaciones intensivas o a la creación de muchos objetos.
+Estabilización Final: Es interesante observar que hacia el final de la gráfica, el consumo de memoria se estabiliza. Esto podría indicar que se ha resuelto algún problema que estaba causando el aumento continuo.
+
+Análisis de la Tabla:
+
+Objetos Dominantes: Los objetos app heap, float, byte, String y varios arrays siguen siendo los principales consumidores de memoria.
+Aumento Significativo: Los valores numéricos en las columnas de "Allocations" y "Total Count" han aumentado considerablemente en comparación con la gráfica anterior, lo que confirma el crecimiento general del consumo de memoria.
+Comparación con la Gráfica Anterior:
+
+Mayor Crecimiento: En esta gráfica, el crecimiento del consumo de memoria es más evidente y constante en comparación con la anterior.
+Picos Más Pronunciados: Los picos en esta gráfica son más altos y más frecuentes, lo que indica una mayor presión sobre la memoria.
+Estabilización Final: A diferencia de la gráfica anterior, esta muestra una estabilización del consumo de memoria hacia el final, lo que podría indicar una corrección en el código.
+Posibles Causas del Aumento de Memoria:
+
+Fugas de Memoria: Es probable que haya objetos que no se estén liberando correctamente, lo que provoca una acumulación constante de memoria.
+Carga de Datos Excesiva: La aplicación podría estar cargando una gran cantidad de datos en memoria sin necesidad.
+Algoritmos Ineficientes: Algunos algoritmos pueden ser ineficientes en términos de uso de memoria, especialmente cuando se trabaja con grandes conjuntos de datos.
+
+Problemas con Colecciones: El uso incorrecto de colecciones como ArrayLists puede llevar a un consumo excesivo de memoria.
+
+Acciones a Tomar:
+
+- Identificar la Fuente de las Fugas: Utilizar herramientas de profiling más avanzadas para identificar los objetos que no se están liberando y las líneas de código responsables.
+- Optimizar el Código: Revisar el código en busca de secciones que puedan estar causando un uso excesivo de memoria y buscar alternativas más eficientes.
+- Reducir la Carga de Datos: Si la aplicación está cargando demasiados datos en memoria, considerar cargar solo los datos necesarios en un momento dado.
+- Utilizar Colecciones Adecuadas: Elegir las colecciones adecuadas para cada tipo de dato y evitar el uso excesivo de ArrayLists.
+- Implementar Mecanismos de Limpieza: Asegurarse de liberar los recursos (como bitmaps, conexiones de base de datos, etc.) cuando ya no sean necesarios.
+
+
+#HU09
+
+Telefono 1:
+![image](https://github.com/user-attachments/assets/7901b3cb-a798-4aa9-a115-4c39916e3023)
+
+
+Análisis de la Gráfica:
+
+- La gráfica muestra un crecimiento constante en el consumo de memoria, con un pico muy pronunciado alrededor del tiempo 20.000. Después de este pico, el consumo de memoria disminuye significativamente.
+- Picos de Memoria: El pico más alto indica un momento en el que la aplicación está utilizando una cantidad extremadamente alta de memoria, posiblemente debido a una operación intensiva o a la creación de una gran cantidad de objetos.
+- Caída Brusca: Después del pico, se observa una caída abrupta en el consumo de memoria, lo que sugiere que se ha liberado una gran cantidad de objetos.
+
+Análisis de la Tabla:
+
+Objetos Dominantes: Los objetos app heap, float, byte, String y varios arrays siguen siendo los principales consumidores de memoria.
+
+Aumento Significativo: Los valores numéricos en las columnas de "Allocations" y "Total Count" han aumentado considerablemente en comparación con las gráficas anteriores, lo que confirma el crecimiento general del consumo de memoria.
+Comparación con las Gráficas Anteriores:
+
+Pico Más Pronunciado: El pico de memoria en esta gráfica es mucho más alto y más localizado en el tiempo en comparación con las anteriores.
+Caída Abrupta: La caída en el consumo de memoria después del pico es más pronunciada en esta gráfica.
+Posibles Causas del Pico de Memoria y la Caída:
+
+Carga de Datos Masiva: Es posible que en el momento del pico, la aplicación haya cargado una cantidad enorme de datos en memoria, como imágenes, archivos o bases de datos.
+Operación Intensiva: Podría haberse ejecutado una operación que requiriera una gran cantidad de recursos de memoria, como un cálculo complejo o una renderización gráfica.
+Fugas de Memoria Temporales: Es posible que se hayan producido fugas de memoria durante un período corto, pero que luego hayan sido corregidas, lo que explicaría la caída en el consumo de memoria.
+Liberación Intencionada de Memoria: La aplicación podría haber liberado intencionalmente una gran cantidad de objetos después del pico, por ejemplo, al cerrar una actividad o limpiar la caché.
+
+Acciones a Tomar:
+
+- Analizar el código de la aplicación en la zona temporal del pico para identificar qué operación se estaba ejecutando y qué objetos se estaban creando.
+- Verificar Fugas de Memoria: Utilizar herramientas de profiling para identificar si hay objetos que no se están liberando correctamente en esa sección del código.
+- Optimizar el Manejo de Datos: Si la causa es la carga de datos excesiva, explorar formas de cargar los datos de manera más eficiente, por ejemplo, utilizando técnicas de paginación o cargando solo los datos necesarios.
+- Mejorar la Eficiencia de los Algoritmos: Si la causa es una operación intensiva, buscar algoritmos más eficientes para realizar esa tarea.
+- Asegurarse de que la aplicación libera los recursos de manera adecuada cuando ya no sean necesarios.
+
 
