@@ -10,9 +10,9 @@
 Issues: 
 
 
-[Scroll en pantalla de agregar album](https://github.com/jchernandezUA/vinylOS-ua/issues/83)
+[Scroll en pantalla de agregar album](https://github.com/jchernandezUA/vinylOS-ua/issues/83) (FIXED)
 
-[Campo de Fecha no es editable desde talkback](https://github.com/jchernandezUA/vinylOS-ua/issues/84)
+[Campo de Fecha no es editable desde talkback](https://github.com/jchernandezUA/vinylOS-ua/issues/84) (FIXED)
 
 - Contenido de duración en tracks
 - No se describe el número de estrellas
