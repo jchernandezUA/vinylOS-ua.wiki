@@ -121,9 +121,9 @@ Como correr las pruebas:
 
 [Diseño de arquitectura](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
-Estimación Sprint 3
-Puntos comprometidos: 27
-Puntos completados: 27
+- Estimación Sprint 3 
+- Puntos comprometidos: 27
+- Puntos completados: 27
 
 Burndown Chart
 <img width="652" alt="Screenshot 2024-11-30 at 2 51 02 a m" src="https://github.com/user-attachments/assets/808abe78-4474-4c60-81f3-772a4954721b">
