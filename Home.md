@@ -153,6 +153,8 @@ Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como
 
 ### Resultados de la estrategia de pruebas
 
+[Estrategías de prueba](https://docs.google.com/document/d/15zDqFgSFNWt160Nv32PwbLhYS_WpinvpeWhJPbwLfUI/edit?usp=sharing)
+
 [Inventario de pruebas exploratorias sprint-3](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
 
 [Pruebas E2E Con Compose Rules](https://github.com/jchernandezUA/vinylOS-ua/tree/main/app/src/androidTest/java/com/uniandes/vynilos)
