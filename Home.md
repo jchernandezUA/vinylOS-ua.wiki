@@ -141,7 +141,7 @@ Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como
  
 [Perfilamiento](https://github.com/jchernandezUA/vinylOS-ua/wiki/Perfilamiento) 
 
-[Reporte de accesibilidad]()
+[Reporte de accesibilidad](https://github.com/jchernandezUA/vinylOS-ua/wiki/Accesiblidad)
 
 ### Resultados de la estrategia de pruebas
 
