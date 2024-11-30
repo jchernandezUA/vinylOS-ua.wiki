@@ -113,15 +113,21 @@ Como correr las pruebas:
 
 [Retro Sprint 2](https://easyretro.io/publicboard/GojAETTB3MRpmIO2MQ72vAwiAQZ2/8c1076ea-376e-409d-b8fb-3284172b6bf1)
 
-[Reunión Semanal 7]()
+[Reunión Semanal 7](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanales#semana-7)
+
+[Reunión Semanal 8](https://github.com/jchernandezUA/vinylOS-ua/wiki/Reuniones-Semanales#semana-8)
 
 ### Documentación
 
 [Diseño de arquitectura]()
 
 Estimación Sprint 2
+Puntos comprometidos: 19
+Puntos completados: 19
 
 Burndown Chart
+<img width="652" alt="Screenshot 2024-11-30 at 2 51 02 a m" src="https://github.com/user-attachments/assets/808abe78-4474-4c60-81f3-772a4954721b">
+
 
 Micro optimizaciones.
 
