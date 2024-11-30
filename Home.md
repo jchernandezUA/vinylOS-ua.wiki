@@ -121,7 +121,7 @@ Como correr las pruebas:
 
 ### Documentación
 
-Nota: "La HU09 - Agregar comentarios a Álbum es un HU adicional"  
+_**Nota: "La HU09 - Agregar comentarios a Álbum" es un HU adicional  **_
 
 [Estrategías de prueba](https://docs.google.com/document/d/15zDqFgSFNWt160Nv32PwbLhYS_WpinvpeWhJPbwLfUI/edit?usp=sharing)
 
