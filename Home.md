@@ -121,6 +121,8 @@ Como correr las pruebas:
 
 ### Documentación
 
+[Estrategías de prueba](https://docs.google.com/document/d/15zDqFgSFNWt160Nv32PwbLhYS_WpinvpeWhJPbwLfUI/edit?usp=sharing)
+
 [Diseño de arquitectura](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
 - Estimación Sprint 3 
@@ -152,8 +154,6 @@ Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como
 [Reporte de accesibilidad](https://github.com/jchernandezUA/vinylOS-ua/wiki/Accesiblidad)
 
 ### Resultados de la estrategia de pruebas
-
-[Estrategías de prueba](https://docs.google.com/document/d/15zDqFgSFNWt160Nv32PwbLhYS_WpinvpeWhJPbwLfUI/edit?usp=sharing)
 
 [Inventario de pruebas exploratorias sprint-3](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
 
