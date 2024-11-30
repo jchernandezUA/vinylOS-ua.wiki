@@ -181,7 +181,6 @@ Las asignaciones son muy altas (305,738), lo que indica un uso intensivo.
 - Objetos de Jetpack Compose (LayoutNode, SemanticsNode): Estos objetos parecen persistir incluso cuando no deberían, posiblemente debido a composiciones excesivas.
 - Cadenas (String): Las cadenas son utilizadas ampliamente, pero su alta cantidad de asignaciones puede deberse a transformaciones repetitivas, como formateos.
 
-Acciones de Mejora:
 
 Acciones de Mejora:
 - Reducir asignaciones innecesarias: Identificar procesos que crean objetos repetidamente (como vistas, cadenas de texto, o datos temporales) y reutilizar objetos en lugar de crear nuevos.
