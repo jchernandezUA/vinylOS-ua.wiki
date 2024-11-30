@@ -119,11 +119,11 @@ Como correr las pruebas:
 
 ### Documentación
 
-[Diseño de arquitectura]()
+[Diseño de arquitectura](https://github.com/jchernandezUA/vinylOS-ua/wiki/Arquitectura)
 
-Estimación Sprint 2
-Puntos comprometidos: 19
-Puntos completados: 19
+Estimación Sprint 3
+Puntos comprometidos: 
+Puntos completados: 
 
 Burndown Chart
 <img width="652" alt="Screenshot 2024-11-30 at 2 51 02 a m" src="https://github.com/user-attachments/assets/808abe78-4474-4c60-81f3-772a4954721b">
@@ -151,7 +151,7 @@ Nota: Android studio toma el nombre como TYPO (VynilOS) y la función DTO() como
 
 ### Resultados de la estrategia de pruebas
 
-[Inventario de pruebas exploratorias sprint-2](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
+[Inventario de pruebas exploratorias sprint-3](https://docs.google.com/spreadsheets/d/1rnO19nhSBDjrzNdtvjGJsFXjyCbl0NOX/edit?gid=1262613204#gid=1262613204)
 
 [Pruebas E2E Con Compose Rules](https://github.com/jchernandezUA/vinylOS-ua/tree/main/app/src/androidTest/java/com/uniandes/vynilos)
 
